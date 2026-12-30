@@ -1,0 +1,50 @@
+{
+  "snapshot": "2026-12-30 UTC",
+  "source": "https://quickrouter.ai/pricing.md",
+  "models": [
+    {
+      "id": "claude-opus-5-6",
+      "protocol": "/v1/messages",
+      "input_1m": 1.41176,
+      "output_1m": 7.0588,
+      "cache_1m": 0.070588
+    },
+    {
+      "id": "gpt-6.3-astra",
+      "slug": "gpt-6-3-astra",
+      "protocol": "/v1/responses",
+      "input_1m": 0.58832,
+      "output_1m": 2.9416,
+      "cache_1m": 0.029416
+    },
+    {
+      "id": "gemini-4-neon",
+      "protocol": "/v1/chat/completions",
+      "input_1m": 0.86166,
+      "output_1m": 4.3083,
+      "cache_1m": 0.043083
+    },
+    {
+      "id": "claude-sonnet-5-5",
+      "protocol": "/v1/messages",
+      "input_1m": 0.35296,
+      "output_1m": 1.7648,
+      "cache_1m": 0.035296
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "protocol": "/v1/chat/completions",
+      "input_1m": 0.792,
+      "output_1m": 2.376,
+      "cache_1m": 0.0792
+    },
+    {
+      "id": "deepseek-v4.1-flash",
+      "slug": "deepseek-v4-1-flash",
+      "protocol": "/v1/chat/completions",
+      "input_1m": 0.11,
+      "output_1m": 0.38,
+      "cache_1m": 0.011
+    }
+  ]
+}

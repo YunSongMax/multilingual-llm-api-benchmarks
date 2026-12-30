@@ -1,0 +1,11 @@
+{
+  "name": "multilingual-llm-api-benchmarks",
+  "version": "1.0.0",
+  "description": "Open-source 30-day coding agent & prompt-cache API cost calculator CLI and 7-language model benchmark ledgers across 279+ AI models.",
+  "type": "module",
+  "bin": {
+    "llm-benchmark-cost": "./bin/benchmark-cost.mjs"
+  },
+  "homepage": "https://quickrouter.ai/en/models",
+  "license": "MIT"
+}
